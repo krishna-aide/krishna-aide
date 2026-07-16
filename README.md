@@ -70,5 +70,5 @@
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: https://linkedin.com/in/your-link
-- 🌐 Portfolio: https://yourwebsite.com
+- 💼 LinkedIn: <<coming soon>>
+- 🌐 Portfolio: <<coming soon>>

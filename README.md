@@ -1,6 +1,6 @@
 # Hi 👋, I'm Krishna
 
-## 🚀 Azure Data Engineer | AI Engineer | Generative AI | Agentic AI Builder
+## 🚀 Azure+ Databricks Data Engineer | AI Engineer | Generative AI | Agentic AI Builder
 
 💡 Passionate about building intelligent data and AI solutions using Azure, Databricks, Large Language Models, and Machine Learning.
 

@@ -32,13 +32,19 @@
 - Python
 
 ### AI & Machine Learning
-- Azure OpenAI
-- OpenAI
-- LangChain
-- Semantic Kernel
-- RAG
+- Azure OpenAI Service
+- OpenAI APIs
+- Databricks Mosaic AI
+- Databricks Agent Framework
+- Agentic AI
 - AI Agents
-- Machine Learning
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- LangGraph
+- Semantic Kernel
+- MLflow
+- Vector Search
+- Prompt Engineering
 
 ### DevOps
 - Git
@@ -48,23 +54,21 @@
 
 ---
 
-## 🏆 Certifications
+🏆 Certifications
+- Microsoft Certified: Azure Data Fundamentals (DP-900)
+- Microsoft Certified: Azure Data Engineer Associate (DP-203)
+- Microsoft Certified: Azure AI Engineer Associate (AI-102)
+- Databricks Data Engineer Associate
+- Databricks Generative AI Engineer Associate
 
-- ✅ DP-900
-- ✅ DP-203
-- ✅ AI-102
-- ✅ Databricks Data Engineer Associate
-- ✅ Databricks Generative AI Associate
 
----
-
-## 📈 Current Focus
-
-- 🤖 AI Agents
-- 🧠 Generative AI
-- 🔍 Retrieval-Augmented Generation (RAG)
-- ⚡ Azure AI Foundry
-- 🏗 Intelligent Data Platforms
+🎯 Current Focus
+🤖 Agentic AI with Databricks
+🧠 Multi-Agent Systems
+🔍 Retrieval-Augmented Generation (RAG)
+⚡ Azure AI Foundry
+🏗️ Intelligent Data Platforms
+🚀 Production-ready AI Applications
 
 ---
 
